@@ -1,0 +1,14 @@
+node_modules/
+*.mp4
+screenshots/
+.claude/
+.agents/
+.firecrawl/
+website intelligence/
+research/
+references/
+competitive-analysis.html
+3d-prompts.html
+SKILL (1).md
+skills-lock.json
+videoframe_5750.png

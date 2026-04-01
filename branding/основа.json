@@ -1,0 +1,111 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Proximanovacond",
+      "role": "body"
+    },
+    {
+      "family": "Itikaf Rus 1",
+      "role": "unknown"
+    }
+  ],
+  "colors": {
+    "primary": "#9F301C",
+    "accent": "#181027",
+    "background": "#FFFFFF",
+    "textPrimary": "#181027",
+    "link": "#181027"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Proximanovacond",
+      "heading": "Proximanovacond"
+    },
+    "fontStacks": {
+      "heading": [
+        "Proximanovacond",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ],
+      "body": [
+        "Proximanovacond",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "Itikaf Rus 1",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "16px",
+      "h2": "16px",
+      "body": "48px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "4px"
+  },
+  "components": {},
+  "images": {
+    "logo": "https://kinzatver.ru/img/43113009_236_q60.webp",
+    "favicon": "https://kinzatver.ru/img/43512677_16.png",
+    "ogImage": "https://kinzatver.ru/img/43506711_1200/og.jpg",
+    "logoAlt": "Logo"
+  },
+  "__llm_logo_reasoning": {
+    "selectedIndex": 0,
+    "reasoning": "Selected #0 because it is visible, located in the header, and matches the brand inferred from the page title and URL ('Кинза').",
+    "confidence": 0.9,
+    "source": "llm"
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "The detected button does not have a vibrant or brand-specific color that typically indicates a primary CTA. It uses a white background, which is not distinctive enough for a primary action."
+    },
+    "secondary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "There is only one button detected, and it does not meet the criteria for a secondary button due to lack of differentiation in color from a primary button."
+    },
+    "confidence": 0.7
+  },
+  "personality": {
+    "tone": "traditional",
+    "energy": "medium",
+    "targetAudience": "Individuals interested in Eastern cuisine delivery"
+  },
+  "designSystem": {
+    "framework": "custom",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0.7,
+    "colors": 0.9,
+    "overall": 0.8
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": true,
+      "llmSucceeded": true,
+      "finalSource": "llm",
+      "rawLogoSelection": {
+        "selectedLogoIndex": 0,
+        "selectedLogoReasoning": "Selected #0 because it is visible, located in the header, and matches the brand inferred from the page title and URL ('Кинза').",
+        "confidence": 0.9
+      }
+    },
+    "buttonClassification": {
+      "llmCalled": true,
+      "llmSucceeded": true
+    }
+  }
+}
